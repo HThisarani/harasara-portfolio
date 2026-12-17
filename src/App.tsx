@@ -348,7 +348,7 @@ export default function App() {
         <section id="contact" className="contact">
           <div className="wrap">
             <h2>Let&rsquo;s build something together</h2>
-            <p className="lead">I am looking for a junior, associate or entry-level role as a full-stack developer, frontend developer, software engineer or QA associate. Email is the quickest way to reach me.</p>
+           <p className="lead">I am looking for a junior, associate or entry-level role in full-stack, frontend or software engineering, QA, business analysis or IT project coordination. Email is the quickest way to reach me.</p>
             <p className="cta">
               <a className="btn primary" href={`mailto:${profile.email}`}>{profile.email}</a>
               <a className="btn" href={profile.linkedin}>LinkedIn</a>

@@ -22,10 +22,15 @@ export const details: Record<string, string[]> = {
     'Includes veterinary appointment scheduling.',
     'Built on the MERN stack: MongoDB, Express, React and Node.',
   ],
-  'Salon Management System': [
+  'Salon Management System (Microservices)': [
     'Microservices-based design, with an API Gateway as the single entry point.',
     'APIs documented with Flasgger (Swagger).',
     'Python and Flask services with SQLite storage.',
+  ],
+  'Salon Management System (Laravel + React)': [
+    'Web-based salon management system.',
+    'Laravel backend with a React frontend.',
+    'MySQL database, managed with phpMyAdmin.',
   ],
   'Exam Timetable System': [
     'Schedules exams automatically.',
@@ -53,8 +58,9 @@ export const details: Record<string, string[]> = {
     'Written in Java with a MySQL database.',
   ],
   'Business Plan Documentation': [
-    'A university project where I wrote a complete business plan.',
-    'Shows my business analysis and documentation skills.',
+    'A university business plan for HeatSmart Innovation, written by a group of four.',
+    'As Marketing Director, I did the market research, customer segments and competitor analysis.',
+    'Contributed to the SWOT analysis with risks and mitigation plans.',
   ],
   'Zara Webpage Redesign': [
     'Redesign of the Zara webpage to improve the user experience.',
